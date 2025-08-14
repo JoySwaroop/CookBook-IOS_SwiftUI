@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA154A2B9A788F00C835F0 /* CookBookApp.swift */; };
+		20FA154F2B9A789000C835F0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20FA154E2B9A789000C835F0 /* Assets.xcassets */; };
+		20FA15522B9A789000C835F0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20FA15512B9A789000C835F0 /* Preview Assets.xcassets */; };
+		20FA157D2B9B344500C835F0 /* Colors.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 20FA157C2B9B344500C835F0 /* Colors.xcassets */; };
+		20FA15DB2B9BC32B00C835F0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA15DA2B9BC32B00C835F0 /* HomeView.swift */; };
+		20FA15DF2B9BC4C100C835F0 /* Receipe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20FA15DE2B9BC4C100C835F0 /* Receipe.swift */; };
+		FA01FEC12E491E6700406C94 /* ImageLoaderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA01FEC02E491E6700406C94 /* ImageLoaderViewModel.swift */; };
+		FA01FEC42E49224E00406C94 /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA01FEC32E49224E00406C94 /* CameraPicker.swift */; };
+		FA0A48922E42303500DDE897 /* ReceipeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0A48912E42303500DDE897 /* ReceipeDetailView.swift */; };
+		FA0A48942E428B2D00DDE897 /* AddReceipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0A48932E428B2D00DDE897 /* AddReceipeView.swift */; };
+		FA0A48962E429A9800DDE897 /* CapsuleTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0A48952E429A9800DDE897 /* CapsuleTextFieldStyle.swift */; };
+		FA0A48982E42A6C300DDE897 /* PrimaryButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0A48972E42A6C300DDE897 /* PrimaryButtonStyle.swift */; };
+		FA0A489A2E42A91F00DDE897 /* AddReceipeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0A48992E42A91F00DDE897 /* AddReceipeViewModel.swift */; };
+		FA45C3282E467A2C0004DCB6 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = FA45C3272E467A2C0004DCB6 /* GoogleService-Info.plist */; };
+		FA45C32B2E467E1B0004DCB6 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = FA45C32A2E467E1B0004DCB6 /* FirebaseAuth */; };
+		FA45C32D2E467E1B0004DCB6 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = FA45C32C2E467E1B0004DCB6 /* FirebaseFirestore */; };
+		FA45C32F2E467E1B0004DCB6 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = FA45C32E2E467E1B0004DCB6 /* FirebaseStorage */; };
+		FAC579202E4B510D00D35F72 /* ProgressComponentView .swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC5791F2E4B510D00D35F72 /* ProgressComponentView .swift */; };
+		FAC714762E40F75400DD72D2 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC714752E40F75400DD72D2 /* LoginViewModel.swift */; };
+		FAC714782E40F7F900DD72D2 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC714772E40F7F900DD72D2 /* RegisterView.swift */; };
+		FAC7147B2E40FD0700DD72D2 /* AuthTextFieldStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC7147A2E40FD0700DD72D2 /* AuthTextFieldStyle.swift */; };
+		FAC7147D2E41363300DD72D2 /* PasswordComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC7147C2E41363300DD72D2 /* PasswordComponentView.swift */; };
+		FAC7147F2E41389700DD72D2 /* RegisterViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC7147E2E41389700DD72D2 /* RegisterViewModel.swift */; };
+		FAC714822E413C2C00DD72D2 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC714812E413C2C00DD72D2 /* SessionManager.swift */; };
+		FAC714842E413CA400DD72D2 /* SessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC714832E413CA400DD72D2 /* SessionState.swift */; };
+		FAC714882E41519900DD72D2 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC714872E41519900DD72D2 /* HomeViewModel.swift */; };
+		FAC9BC2E2E47798700AE3178 /* LoadingComponentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC9BC2D2E47798700AE3178 /* LoadingComponentView.swift */; };
+		FAC9BC302E47DDAC00AE3178 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC9BC2F2E47DDAC00AE3178 /* User.swift */; };
+		FAFA61A02E40DE960013A87B /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAFA619F2E40DE960013A87B /* LoginView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		20FA15472B9A788F00C835F0 /* CookBook.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CookBook.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		20FA154A2B9A788F00C835F0 /* CookBookApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CookBookApp.swift; sourceTree = "<group>"; };
+		20FA154E2B9A789000C835F0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		20FA15512B9A789000C835F0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		20FA157C2B9B344500C835F0 /* Colors.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Colors.xcassets; sourceTree = "<group>"; };
+		20FA15DA2B9BC32B00C835F0 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		20FA15DE2B9BC4C100C835F0 /* Receipe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Receipe.swift; sourceTree = "<group>"; };
+		FA01FEC02E491E6700406C94 /* ImageLoaderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageLoaderViewModel.swift; sourceTree = "<group>"; };
+		FA01FEC32E49224E00406C94 /* CameraPicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraPicker.swift; sourceTree = "<group>"; };
+		FA01FEC52E492BFD00406C94 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		FA0A48912E42303500DDE897 /* ReceipeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReceipeDetailView.swift; sourceTree = "<group>"; };
+		FA0A48932E428B2D00DDE897 /* AddReceipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeView.swift; sourceTree = "<group>"; };
+		FA0A48952E429A9800DDE897 /* CapsuleTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CapsuleTextFieldStyle.swift; sourceTree = "<group>"; };
+		FA0A48972E42A6C300DDE897 /* PrimaryButtonStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryButtonStyle.swift; sourceTree = "<group>"; };
+		FA0A48992E42A91F00DDE897 /* AddReceipeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddReceipeViewModel.swift; sourceTree = "<group>"; };
+		FA45C3272E467A2C0004DCB6 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		FAC5791F2E4B510D00D35F72 /* ProgressComponentView .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProgressComponentView .swift"; sourceTree = "<group>"; };
+		FAC714752E40F75400DD72D2 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		FAC714772E40F7F900DD72D2 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		FAC7147A2E40FD0700DD72D2 /* AuthTextFieldStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthTextFieldStyle.swift; sourceTree = "<group>"; };
+		FAC7147C2E41363300DD72D2 /* PasswordComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PasswordComponentView.swift; sourceTree = "<group>"; };
+		FAC7147E2E41389700DD72D2 /* RegisterViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterViewModel.swift; sourceTree = "<group>"; };
+		FAC714812E413C2C00DD72D2 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		FAC714832E413CA400DD72D2 /* SessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionState.swift; sourceTree = "<group>"; };
+		FAC714872E41519900DD72D2 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		FAC9BC2D2E47798700AE3178 /* LoadingComponentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingComponentView.swift; sourceTree = "<group>"; };
+		FAC9BC2F2E47DDAC00AE3178 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		FAFA619F2E40DE960013A87B /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		20FA15442B9A788F00C835F0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FA45C32B2E467E1B0004DCB6 /* FirebaseAuth in Frameworks */,
+				FA45C32D2E467E1B0004DCB6 /* FirebaseFirestore in Frameworks */,
+				FA45C32F2E467E1B0004DCB6 /* FirebaseStorage in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		20FA153E2B9A788F00C835F0 = {
+			isa = PBXGroup;
+			children = (
+				20FA15492B9A788F00C835F0 /* CookBook */,
+				20FA15482B9A788F00C835F0 /* Products */,
+				20FA156A2B9B330700C835F0 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		20FA15482B9A788F00C835F0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				20FA15472B9A788F00C835F0 /* CookBook.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		20FA15492B9A788F00C835F0 /* CookBook */ = {
+			isa = PBXGroup;
+			children = (
+				FA01FEC52E492BFD00406C94 /* Info.plist */,
+				FA01FEC22E49222E00406C94 /* Utility */,
+				FAC714802E413C1300DD72D2 /* Managers */,
+				FAC714792E40FCC500DD72D2 /* Components */,
+				FAFA61A12E40E6910013A87B /* ViewModels */,
+				20FA157E2B9B41B700C835F0 /* Views */,
+				20FA156F2B9B333500C835F0 /* Models */,
+				20FA154A2B9A788F00C835F0 /* CookBookApp.swift */,
+				20FA154E2B9A789000C835F0 /* Assets.xcassets */,
+				20FA15502B9A789000C835F0 /* Preview Content */,
+				20FA157C2B9B344500C835F0 /* Colors.xcassets */,
+				FA45C3272E467A2C0004DCB6 /* GoogleService-Info.plist */,
+			);
+			path = CookBook;
+			sourceTree = "<group>";
+		};
+		20FA15502B9A789000C835F0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				20FA15512B9A789000C835F0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		20FA156A2B9B330700C835F0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		20FA156F2B9B333500C835F0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				20FA15DE2B9BC4C100C835F0 /* Receipe.swift */,
+				FAC714832E413CA400DD72D2 /* SessionState.swift */,
+				FAC9BC2F2E47DDAC00AE3178 /* User.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		20FA157E2B9B41B700C835F0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				20FA15DA2B9BC32B00C835F0 /* HomeView.swift */,
+				FAFA619F2E40DE960013A87B /* LoginView.swift */,
+				FAC714772E40F7F900DD72D2 /* RegisterView.swift */,
+				FA0A48912E42303500DDE897 /* ReceipeDetailView.swift */,
+				FA0A48932E428B2D00DDE897 /* AddReceipeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		FA01FEC22E49222E00406C94 /* Utility */ = {
+			isa = PBXGroup;
+			children = (
+				FA01FEC32E49224E00406C94 /* CameraPicker.swift */,
+			);
+			path = Utility;
+			sourceTree = "<group>";
+		};
+		FAC714792E40FCC500DD72D2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FAC7147A2E40FD0700DD72D2 /* AuthTextFieldStyle.swift */,
+				FAC7147C2E41363300DD72D2 /* PasswordComponentView.swift */,
+				FA0A48952E429A9800DDE897 /* CapsuleTextFieldStyle.swift */,
+				FA0A48972E42A6C300DDE897 /* PrimaryButtonStyle.swift */,
+				FAC9BC2D2E47798700AE3178 /* LoadingComponentView.swift */,
+				FAC5791F2E4B510D00D35F72 /* ProgressComponentView .swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		FAC714802E413C1300DD72D2 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				FAC714812E413C2C00DD72D2 /* SessionManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		FAFA61A12E40E6910013A87B /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				FAC714752E40F75400DD72D2 /* LoginViewModel.swift */,
+				FAC7147E2E41389700DD72D2 /* RegisterViewModel.swift */,
+				FAC714872E41519900DD72D2 /* HomeViewModel.swift */,
+				FA0A48992E42A91F00DDE897 /* AddReceipeViewModel.swift */,
+				FA01FEC02E491E6700406C94 /* ImageLoaderViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		20FA15462B9A788F00C835F0 /* CookBook */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 20FA15552B9A789000C835F0 /* Build configuration list for PBXNativeTarget "CookBook" */;
+			buildPhases = (
+				20FA15432B9A788F00C835F0 /* Sources */,
+				20FA15442B9A788F00C835F0 /* Frameworks */,
+				20FA15452B9A788F00C835F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CookBook;
+			packageProductDependencies = (
+				FA45C32A2E467E1B0004DCB6 /* FirebaseAuth */,
+				FA45C32C2E467E1B0004DCB6 /* FirebaseFirestore */,
+				FA45C32E2E467E1B0004DCB6 /* FirebaseStorage */,
+			);
+			productName = CookBook;
+			productReference = 20FA15472B9A788F00C835F0 /* CookBook.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		20FA153F2B9A788F00C835F0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					20FA15462B9A788F00C835F0 = {
+						CreatedOnToolsVersion = 15.0.1;
+					};
+				};
+			};
+			buildConfigurationList = 20FA15422B9A788F00C835F0 /* Build configuration list for PBXProject "CookBook" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 20FA153E2B9A788F00C835F0;
+			packageReferences = (
+				FA45C3292E467E1B0004DCB6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = 20FA15482B9A788F00C835F0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				20FA15462B9A788F00C835F0 /* CookBook */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		20FA15452B9A788F00C835F0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20FA15522B9A789000C835F0 /* Preview Assets.xcassets in Resources */,
+				FA45C3282E467A2C0004DCB6 /* GoogleService-Info.plist in Resources */,
+				20FA157D2B9B344500C835F0 /* Colors.xcassets in Resources */,
+				20FA154F2B9A789000C835F0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		20FA15432B9A788F00C835F0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20FA15DF2B9BC4C100C835F0 /* Receipe.swift in Sources */,
+				20FA15DB2B9BC32B00C835F0 /* HomeView.swift in Sources */,
+				FAC579202E4B510D00D35F72 /* ProgressComponentView .swift in Sources */,
+				FA0A489A2E42A91F00DDE897 /* AddReceipeViewModel.swift in Sources */,
+				FAC7147B2E40FD0700DD72D2 /* AuthTextFieldStyle.swift in Sources */,
+				FAFA61A02E40DE960013A87B /* LoginView.swift in Sources */,
+				FA0A48982E42A6C300DDE897 /* PrimaryButtonStyle.swift in Sources */,
+				FA0A48962E429A9800DDE897 /* CapsuleTextFieldStyle.swift in Sources */,
+				FA01FEC12E491E6700406C94 /* ImageLoaderViewModel.swift in Sources */,
+				FAC714782E40F7F900DD72D2 /* RegisterView.swift in Sources */,
+				FAC714842E413CA400DD72D2 /* SessionState.swift in Sources */,
+				FA01FEC42E49224E00406C94 /* CameraPicker.swift in Sources */,
+				FA0A48942E428B2D00DDE897 /* AddReceipeView.swift in Sources */,
+				FAC714762E40F75400DD72D2 /* LoginViewModel.swift in Sources */,
+				FAC714882E41519900DD72D2 /* HomeViewModel.swift in Sources */,
+				FA0A48922E42303500DDE897 /* ReceipeDetailView.swift in Sources */,
+				20FA154B2B9A788F00C835F0 /* CookBookApp.swift in Sources */,
+				FAC7147F2E41389700DD72D2 /* RegisterViewModel.swift in Sources */,
+				FAC9BC2E2E47798700AE3178 /* LoadingComponentView.swift in Sources */,
+				FAC714822E413C2C00DD72D2 /* SessionManager.swift in Sources */,
+				FAC7147D2E41363300DD72D2 /* PasswordComponentView.swift in Sources */,
+				FAC9BC302E47DDAC00AE3178 /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		20FA15532B9A789000C835F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		20FA15542B9A789000C835F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		20FA15562B9A789000C835F0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CookBook/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CookBook/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Cookbook would like to use your camera to take pictures";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Cookbook would like to use your access to upload images of Recipies";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joyswaroop.CookBook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		20FA15572B9A789000C835F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CookBook/Preview Content\"";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = CookBook/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Cookbook would like to use your camera to take pictures";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Cookbook would like to use your access to upload images of Recipies";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.joyswaroop.CookBook;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20FA15422B9A788F00C835F0 /* Build configuration list for PBXProject "CookBook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20FA15532B9A789000C835F0 /* Debug */,
+				20FA15542B9A789000C835F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		20FA15552B9A789000C835F0 /* Build configuration list for PBXNativeTarget "CookBook" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20FA15562B9A789000C835F0 /* Debug */,
+				20FA15572B9A789000C835F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		FA45C3292E467E1B0004DCB6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FA45C32A2E467E1B0004DCB6 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA45C3292E467E1B0004DCB6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		FA45C32C2E467E1B0004DCB6 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA45C3292E467E1B0004DCB6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		FA45C32E2E467E1B0004DCB6 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FA45C3292E467E1B0004DCB6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 20FA153F2B9A788F00C835F0 /* Project object */;
+}
